@@ -1,0 +1,29 @@
+go 1.22.5
+
+use (
+	./bitset
+	./circuit
+	./counter
+	./deque
+	./either
+	./fsm
+	./heap
+	./interval
+	./lazy
+	./linkedlist
+	./lrucache
+	./maputil
+	./multimap
+	./objectpool
+	./pipeline
+	./promise
+	./ratelimiter
+	./retry
+	./ringbuffer
+	./semaphore
+	./set
+	./singleflight
+	./skiplist
+	./sliceutil
+	./structmap
+)
